@@ -1,0 +1,19 @@
+{
+  "name": "libsodium",
+  "version": "0.0.0.0",
+  "schemaVersion": 2,
+  "kind": "StaticLib",
+  "description": "TODO: one-line description of libsodium",
+  "dependencies": {},
+  "build": {
+    "system": "cmake",
+    "configs": [
+      "Debug",
+      "Release",
+      "RelWithDebInfo",
+      "MinSizeRel"
+    ],
+    "configure": [],
+    "installDir": "install"
+  }
+}
